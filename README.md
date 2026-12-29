@@ -1,5 +1,5 @@
 # morena-club
-Official website and digital presence for Morena Cafe.
+Official website and digital presence for Morena Breakfast Club.
 
 ☀️ Morena Club
 
