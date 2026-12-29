@@ -1,4 +1,4 @@
-# morena-cafe
+# morena-club
 Official website and digital presence for Morena Cafe.
 
 ☀️ Morena Club
